@@ -106,7 +106,7 @@ Smart-Railway-Platform-Clock-Announcement-Controller/
 
 ## 🧩 System Architecture (Block Diagram)
 
-<img width="1264" height="842" alt="blockdia" src="https://github.com/user-attachments/assets/0d8ec7d8-ab0f-4ad7-9d4d-3ee6b629ecd9" />
+<img width="1536" height="1024" alt="Smart Railway Clock Controller Diagram" src="https://github.com/user-attachments/assets/69ff6210-d8c4-4f13-8f8f-f0ddc8fe56cf" />
 
 
 **Signal flow:**
